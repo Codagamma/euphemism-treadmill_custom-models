@@ -1,0 +1,9 @@
+Docs/
+text-clean/
+.idea/
+
+text-clean.tar.bz2
+londonlives.zip
+
+*.model
+*.npy
